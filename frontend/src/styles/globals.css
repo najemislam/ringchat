@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-black bg-white whitespace-pre-wrap select-none;
+  }
+
+  main {
+    @apply w-screen h-screen;
+  }
+
+  .scroll-base {
+    @apply flex flex-col grow overflow-y-scroll;
+  }
+
+  .btn-base {
+    @apply flex-center shrink-0 px-6 py-2 border-2 border-transparent rounded-xl;
+  }
+
+  .btn-stroke {
+    @apply btn-base text-primary-fill-hover border-muted;
+  }
+
+  .btn-fill {
+    @apply btn-base text-white-fill-hover border-primary;
+  }
+
+  .input-base {
+    @apply px-4 py-2 border-muted-xl shadow-sm appearance-none focus:outline-none focus:border-primary-light;
+  }
+
+  .icon-base {
+    @apply size-5 shrink-0 hover:cursor-pointer;
+  }
+
+  .icon-inside {
+    @apply absolute right-2 top-1/2 -translate-y-1/2;
+  }
+
+  .li-menu-base {
+    @apply flex-center p-2 hover:cursor-pointer;
+  }
+}
+
+@layer components {
+  .container-main {
+    @apply scroll-base space-y-12 p-12;
+  }
+
+  .container-sidebar {
+    @apply flex flex-col shrink-0 w-[16rem] bg-muted;
+  }
+
+  .container-sidebar-top {
+    @apply flex flex-row items-center space-x-4 px-4 py-5 text-primary;
+  }
+
+  .container-folder {
+    @apply flex-row flex-between-center space-x-1 px-2 py-1 font-medium text-primary bg-white bg-opacity-50 shadow-sm;
+  }
+
+  .container-chatroom {
+    @apply flex-row flex-between-center space-x-1 mx-2 my-1 rounded-xl;
+  }
+
+  .container-sidebar-name {
+    @apply flex-row flex-left-center grow space-x-2 p-2 overflow-hidden hover:cursor-pointer;
+  }
+
+  .container-check-visible {
+    @apply flex-row flex-left-center space-x-1 p-2;
+  }
+
+  .container-menu {
+    @apply flex flex-col w-[10rem] bg-white divide-y divide-muted border-muted-lg shadow-lg overflow-hidden z-10;
+  }
+
+  .container-select-option {
+    @apply flex-row flex-left-center;
+  }
+
+  .container-stat {
+    @apply flex-row flex-left-center space-x-1 w-[4rem];
+  }
+
+  .btn-auth-active {
+    @apply btn-base grow font-medium text-primary border-0 rounded-none;
+  }
+
+  .btn-auth-inactive {
+    @apply btn-base grow text-gray border-0 rounded-none hover:font-medium hover:text-primary;
+  }
+
+  .li-menu-default {
+    @apply li-menu-base text-primary-fill-hover;
+  }
+}
+
+@layer utilities {
+  .h-topbar {
+    @apply h-12;
+  }
+
+  .sy-auth-input {
+    @apply mt-5;
+  }
+
+  .ms-select-option {
+    @apply ms-2;
+  }
+
+  .flex-center {
+    @apply flex justify-center items-center;
+  }
+
+  .flex-left-center {
+    @apply flex justify-start items-center;
+  }
+
+  .flex-right-center {
+    @apply flex justify-end items-center;
+  }
+
+  .flex-between-center {
+    @apply flex justify-between items-center;
+  }
+
+  .text-primary-fill-hover {
+    @apply text-primary hover:text-white hover:bg-primary;
+  }
+
+  .text-white-fill-hover {
+    @apply text-white bg-primary hover:bg-primary-dark;
+  }
+
+  .text-red-fill-hover {
+    @apply text-red bg-white hover:text-white hover:bg-red;
+  }
+
+  .text-primary-hover {
+    @apply text-primary hover:text-primary-dark;
+  }
+
+  .text-gray-hover {
+    @apply text-gray hover:text-primary;
+  }
+
+  .text-gray-hover-red {
+    @apply text-gray hover:text-red;
+  }
+
+  .border-muted-lg {
+    @apply border-2 border-muted rounded-lg;
+  }
+
+  .border-muted-xl {
+    @apply border-2 border-muted rounded-xl;
+  }
+
+  .text-overflow {
+    @apply whitespace-nowrap overflow-hidden;
+  }
+
+  code {
+    white-space: pre-wrap !important;
+  }
+}
